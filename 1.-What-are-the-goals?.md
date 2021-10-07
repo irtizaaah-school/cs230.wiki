@@ -1,1 +1,0 @@
-Our goal is to create a convenient, accessible, and encrypted authentication service for our users. Our primary goal is to make sure our customers have secure and easy access to their information. Our secondary goal is to provide a service that satisfies the customers’ needs and the increasing need for better security.
