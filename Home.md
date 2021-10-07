@@ -1,1 +1,2 @@
-Welcome to the cs230 wiki!
+#USecure
+Security made safe and easy
