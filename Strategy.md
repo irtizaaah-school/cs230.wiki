@@ -6,7 +6,7 @@ Our AI powered algorithm as opposed to our competitors like duo.
 Our commitment to strong security and privacy. 
 
 # Milestones (OKR) 
-1. Improve prediction algorithm to a 90% accuracy rate
+1. Create a robust platform with beta users by the first year
 > Improve prediction algorithm to a 90% accuracy rate
 
 2. Transition to final product (alpha) by the second year
