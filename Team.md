@@ -3,9 +3,9 @@ Xinye Zhang is a student in Computer Science at California State University East
 
 # Irtiza Khan
 Irtiza Khan is a Computer Science undergraduate 3rd year student at California State University East Bay. He received his associates degree in mathematics from Glendale Community College. He serves as one of the founders of uSecure, a company seeking to streamline authentication for companies and educational institutions. The goal of the company is to help simplify and strengthen security for every user through an intelligent algorithm. He, along with his co-founders, are deeply committed to privacy and security. Khan was previously accepted into a NASA scholarship program where he was a part of a team-competition to build a mock rover that could traverse a simulated Martian environment. He was awarded a most valuable player medal due to his contribution on the software end. 
-Anthony Perez
+
+# Anthony Perez
 Anthony is currently in his 5th year at California State University East Bay going for his bachelor’s degree in computer science. Beginning his entrepreneurial journey in his first business venture as a co-founder of Usecure. Anthony, however still learning the ropes of computer science, has experience in teamwork, group dynamics, and working to achieve a common goal. Anthony looks forward to helping others feel safe and secure with technology authorizations. Also adapting and learning as a company and as technology advances.
 
 # Gurjas Singh
 Gurjas Singh is a third year computer science student at California State University East Bay. He’s only had some experience collaborating on small tech projects with friends prior to serving as a founder of uSecure, but is looking forward to helping people safely and easily access their private information. He takes technology, security, and privacy very seriously. Gurjas has plenty of experience in C++, Python, and Swift, but is dedicated to betting uSecure through gaining more experience in fields like  machine learning and artificial intelligence. 
-
