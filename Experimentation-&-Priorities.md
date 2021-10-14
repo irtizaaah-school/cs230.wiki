@@ -19,8 +19,6 @@ JavaScript is highly supported in every browser in the market today. HTML and CS
 > (i.e. 40% discount for first year)
 > (i.e. Small business have reduced annual fee)
 4. Reach weekly employee satisfaction of a rating of 4/5
-> Send a survey to every employee every couple weeks gives feedback by rating their work/life balance. Suggestion poll will allow employees to add suggestions or vote up a suggestion for anything they want addressed. Issues are addressed from most voted suggestion to least.
-> Reach out to employees for feedback
 > Send a survey to every employee every couple weeks gives feedback by rating their work/life balance. 
 > Suggestion poll will allow employees to add suggestions or vote up a suggestion for anything they want addressed.
 > Issues are addressed from most voted suggestion to least.
