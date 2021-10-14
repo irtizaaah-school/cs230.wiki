@@ -10,7 +10,6 @@ JavaScript is highly supported in every browser in the market today. HTML and CS
 # Experimentation
 1. Create a robust platform with beta users by the first year
 > Run 1000 simulations and evaluate accuracy rate by ((Tn + Tc)/Ts) where Tn = total not accurate simulations, Tc = total accurate simulations, Ts = total simulations
-> Use user data anonymously to improve algorithm prediction to a 90% success rate
 2. Transition to final product (alpha) by the second year
 > Monetize system by having users pay to save more than 5 accounts on the system
 > Alternatively, user can get application for free if they share application and someone else to join
