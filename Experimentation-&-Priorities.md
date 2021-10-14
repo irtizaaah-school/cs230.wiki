@@ -15,7 +15,7 @@ JavaScript is highly supported in every browser in the market today. HTML and CS
 > Monetize system by having users pay to store more than 5 accounts on the system at a time (pro feature).
 > Alternatively, user can get pro features for free if they share service to someone else and they join
 3. Partner with at least 100 schools/universities/companies across the country
-> Set various competitive prices and benefits for companies/universities to use our application over existing authentication tools. Run a cost-benefit analysis for various discount and benefit packages, and see which one is most effective and cost efficient. 
+> Set various competitive prices and benefits for companies/universities to incentivize using our application over existing authentication tools. Run a cost-benefit analysis for various discount and benefit packages, and see which one is most effective and cost efficient. 
 > (i.e. 40% discount for first year)
 > (i.e. Small business have reduced annual fee)
 4. Reach weekly employee satisfaction of a rating of 4/5
