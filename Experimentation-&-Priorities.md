@@ -16,7 +16,7 @@ JavaScript is highly supported in every browser in the market today. HTML and CS
 3. Reach out to various companies and schools by third year
 > Set a competitive price for companies/universities to use our application over existing authentication tools with first year being on a discount
 4. Improve satisfaction by fourth year
-> Increase expenditure on office space and amenities
+> Send a survey to every employee every couple weeks for their feedback on their work/life balance.
 > Reach out to employees for feedback
 5. Expand company by fifth year
 > Offer smaller schools and companies our service for a smaller price and first year completely free
