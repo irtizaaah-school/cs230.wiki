@@ -9,20 +9,16 @@ JavaScript is highly supported in every browser in the market today. HTML and CS
 
 # Experimentation
 1. Create a robust platform with beta users by the first year
-> Run 1000 simulations and evaluate accuracy rate by ((Tn + Tc)/Ts) where Tn = total not accurate samples, Tc = total accurate samples, Ts = total samples
-2. Reach 500 weekly active subscribed users
-> Monetize system by having users pay to store more than 5 accounts on the system at a time (pro feature).
-> Alternatively, user can get pro features for free if they share service to someone else and they join
-3. Partner with at least 100 schools/universities/companies across the country
-> Set various competitive prices and benefits for companies/universities to use our application over existing authentication tools. Run a cost-benefit analysis for various discount and benefit packages, and see which one is most effective and cost efficient. 
-> (i.e. 40% discount for first year)
-> (i.e. Small business have reduced annual fee)
-4. Reach weekly employee satisfaction of a rating of 4/5
-> Send a survey to every employee every couple weeks gives feedback by rating their work/life balance. 
-> Suggestion poll will allow employees to add suggestions or vote up a suggestion for anything they want addressed.
-> Issues are addressed from most voted suggestion to least.
-5. Expand company by fifth year
-> Offer smaller schools and companies our service for a smaller price and first year completely free
+> Receive 200 user feedback a week on whether algorithm successfully predicted if the person trying to log in was them or not
+> Use user data anonymously to improve algorithm prediction to a 90% success rate
+2. Transition to final product (alpha) by the second year
+> Monetize system by having users pay to save more than 5 accounts on the system
+> Alternatively, user can get application for free if they share application and someone else to join
+3. Reach out to various companies and schools by third year
+> Set a competitive price for companies/universities to use our application over existing authentication tools with first year being on a discount
+4. Improve satisfaction by fourth year
+> Increase expenditure on office space and amenities
+> Reach out to employees for feedback
 
 
 # Priorities
