@@ -12,7 +12,7 @@ JavaScript is highly supported in every browser in the market today. HTML and CS
 > Receive 200 user feedback a week on whether algorithm successfully predicted if the person trying to log in was them or not
 > Use user data anonymously to improve algorithm prediction to a 90% success rate
 2. Transition to final product (alpha) by the second year
-> Monetize system by having users pay for to save more than 5 accounts on the system
+> Monetize system by having users pay to save more than 5 accounts on the system
 > Alternatively, user can get application for free if they share application and someone else to join
 3. Reach out to various companies and schools by third year
 > Set a competitive price for companies/universities to use our application over existing authentication tools with first year being on a discount
