@@ -13,10 +13,12 @@ JavaScript is highly supported in every browser in the market today. HTML and CS
 2. Reach 500 weekly active subscribed users
 > Monetize system by having users pay to store more than 5 accounts on the system at a time (pro feature). 
 > Alternatively, user can get pro features for free if they share service to someone else and they join
-3. Reach out to various companies and schools by third year
-> Set a competitive price for companies/universities to use our application over existing authentication tools with first year being on a discount
-4. Improve satisfaction by fourth year
-> Send a survey to every employee every couple weeks for their feedback on their work/life balance.
+3. Partner with at least 100 schools/universities/companies across the country
+> Set various competitive prices and benefits for companies/universities to use our application over existing authentication tools. Run a cost-benefit analysis for various discount and benefit packages, and see which one is most effective and cost efficient. 
+> (i.e. 40% discount for first year)
+> (i.e. Small business have reduced annual fee)
+4. Reach weekly employee satisfaction of a rating of 4/5
+> Send a survey to every employee every couple weeks gives feedback by rating their work/life balance. Suggestion poll will allow employees to add suggestions or vote up a suggestion for anything they want addressed. Issues are addressed from most voted suggestion to least.
 > Reach out to employees for feedback
 5. Expand company by fifth year
 > Offer smaller schools and companies our service for a smaller price and first year completely free
