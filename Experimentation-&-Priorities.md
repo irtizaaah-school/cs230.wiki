@@ -12,8 +12,7 @@ JavaScript is highly supported in every browser in the market today. HTML and CS
 > Run simulations and evaluate accuracy rate by ((Tn + Tc)/Ts) where Tn = total not accurate samples, Tc = total accurate samples, Ts = total samples
 2. Reach 500 weekly active subscribed users
 > Monetize system by having users pay to store more than 5 accounts on the system at a time (pro feature). 
-> Monetize system by having users pay to store more than 5 accounts on the system at a time (pro feature).
-> Alternatively, user can get pro features for free if they share service to someone else and they join
+> Alternatively, users can get pro features for free if they share service to someone else and they join
 3. Partner with at least 100 schools/universities/companies across the country
 > Set various competitive prices and benefits for companies/universities to incentivize using our application over existing authentication tools. Run a cost-benefit analysis for various discount and benefit packages, and see which one is most effective and cost efficient. 
 > (i.e. 40% discount for first year)
