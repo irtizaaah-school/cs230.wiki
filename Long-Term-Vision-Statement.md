@@ -16,7 +16,7 @@ We value privacy and convenience above all else.
 Our mission is to help websites communicate better and more conveniently with our devices for authentication purposes.
 
 # How We are making an impact
-Our startup can bring accessibility to those who have limited access to wifi and technology. Our system can also bring faster, more secure connectivity that ensures the privacy and protection of our users’ data.
+Our startup brings faster, more secure connectivity that ensures the privacy and protection of our users’ data.
 We believe that we will have a big impact for everyone because our system will be accessible and easy to use even in a fast paced environment.
 
 # Our Passions
