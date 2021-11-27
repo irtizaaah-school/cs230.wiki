@@ -20,6 +20,8 @@ Our startup brings faster, more secure connectivity that ensures the privacy and
 We believe that we will have a big impact for everyone because our system will be accessible and easy to use even in a fast paced environment.
 
 # Our Passions
-Our passions are all aligned when it comes to our privacy and also ease of use. The fact that we all share the common dislike towards current authentication systems such as Duo really engages our passions because there are so many problems that can be solved to enhance the system.
+Our passions are all aligned when it comes to our privacy and also ease of use. The fact there are no industry leading technologies that truly prioritize both  people’s time and safety has brought this team together to not only create something that's special, but also a necessity.
+
+
 
 
