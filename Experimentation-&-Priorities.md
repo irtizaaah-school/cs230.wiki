@@ -15,9 +15,10 @@ We can create a prototype with a small group of people if we use the proper tech
 > 1. Monetize pro-users (frequent users that use service to store and secure more than 10 accounts).
 > 2. Use the revenue to start investing in more servers to handle current (and potential future)load while maintaining the same fast performance.
 4. Partner with at least 100 schools/universities/companies across the country
-> 1. Set various competitive prices and benefits for companies/universities to incentivize using our application over existing authentication tools. Run a cost-benefit analysis for various discount and benefit packages, and see which one is most effective and cost efficient. 
-> 2. (i.e. 40% discount for first year)
-> 3. (i.e. Small business have reduced annual fee)
+> 1. Set various competitive prices and benefits for companies/universities to incentivize using our application over existing authentication tools. 
+> 2. Run a cost-benefit analysis for various discount and benefit packages, and see which one is most effective and cost efficient. 
+> 3. (i.e. 40% discount for first year)
+> 4. (i.e. Small business have reduced annual fee)
 5. Reach weekly employee satisfaction of a rating of 4/5
 > 1. Send a survey to every employee every couple weeks gives feedback by rating their work/life balance. 
 > 2. Suggestion poll will allow employees to add suggestions or vote up a suggestion for anything they want addressed.
