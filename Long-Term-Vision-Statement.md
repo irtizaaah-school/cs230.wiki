@@ -1,5 +1,6 @@
 # Our Goals
-Our goal is to create a convenient, accessible, and encrypted authentication service for our users. Our primary goal is to make sure our customers have secure and easy access to their information. Our secondary goal is to provide a service that satisfies the customers’ needs and the increasing need for better security.
+Our goal is to create a convenient, accessible, and encrypted authentication service for our users. Unlike current services like Duo, we use intelligent algorithms to figure out whether your login activity is normal (Is the login attempt from a different country? Is it at an unusual time? Is it outside of your usual patterns?...etc). Based on this the algorithm will or will not request for a secondary verification from a different device. This keeps your account secure without making it unnecessarily tedious. 
+
 
 # How We Started
 The inconvenience of having to use our phones to log into the blackboard every time. Sometimes we may forget our phones and not even be able to access our work blackboard. It is already so distracting to have our phones while trying to focus on school work, but we need them to log on. Our idea came from the inconvenience that Duo has created since it is inconvenient and unpractical to authenticate a login every couple hours.
