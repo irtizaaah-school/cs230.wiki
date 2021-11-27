@@ -1,4 +1,4 @@
-# DAVID BUCKMAN, DIRECTOR of G4S
+# David Buckman, Director of G4S
 G4S is a security company worth about $9.8 billion dollars, making it one of the biggest in the market. David has over 15 years of experience in the security industry and over 30 years of legal expertise. His skillset combines to form an incredibly useful asset for our company.
 
 # Chuck Robbins, CEO of Cisco
