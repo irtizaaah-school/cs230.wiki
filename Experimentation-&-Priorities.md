@@ -25,4 +25,5 @@ Server Side: nodeJS
 
 
 # Priorities
-Our highest priority is testing our prediction algorithm.
+Our highest priority is testing our prediction algorithm, followed by properly scaling up to ensure growth and performance.
+
