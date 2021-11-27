@@ -1,6 +1,3 @@
-# Who we learnt from 
-https://venturebeat.com/2018/08/08/heartland-tech-weekly-how-duo-security-built-a-2-35-billion-company-in-ann-arbor/_
-
 # What Sets Us Apart
 Our AI powered algorithm as opposed to our competitors like duo.
 Our commitment to strong security and privacy. 
