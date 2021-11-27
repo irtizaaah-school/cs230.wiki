@@ -3,7 +3,7 @@ We can create a prototype with a small group of people if we use the proper tech
 
 1. Client Side (websites): JavaScript, HTML, CSS, and React JS
 2. Apps (Android and iOS): React Native 
-3. Server Side: nodeJS
+3. Server Side: nodeJS, Python
 
 # Experimentation
 1. Create a robust platform with beta users by the first year
