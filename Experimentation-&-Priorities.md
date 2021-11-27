@@ -12,8 +12,8 @@ Server Side: nodeJS
 > Offer services for free or at a deficit to individual users (recover costs from partnerships with business and companies in later quarter).
 > Run targeted advertisements
 3. Expand to number of servers proportional to current and potential customers
-> Monetize pro-users (frequent users that use service to store and secure more than 10 accounts)
-> Use the revenue to start investing in more servers to handle current (and potential future)load while maintaining the same fast performance
+> Monetize pro-users (frequent users that use service to store and secure more than 10 accounts).
+> Use the revenue to start investing in more servers to handle current (and potential future)load while maintaining the same fast performance.
 4. Partner with at least 100 schools/universities/companies across the country
 > Set various competitive prices and benefits for companies/universities to incentivize using our application over existing authentication tools. Run a cost-benefit analysis for various discount and benefit packages, and see which one is most effective and cost efficient. 
 > (i.e. 40% discount for first year)
