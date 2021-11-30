@@ -81,3 +81,7 @@ Our commitment to strong security and privacy.
 5. Improve satisfaction by fifth year
 > Reach weekly employee satisfaction a rating of 4/5
 
+# Slogan
+
+***
+Security made safe and easy
