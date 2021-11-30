@@ -57,3 +57,27 @@ Anthony is currently in his 5th year at California State University East Bay goi
 
 ### Gurjas Singh
 Gurjas Singh is a third year computer science student at California State University East Bay. He’s only had some experience collaborating on small tech projects with friends prior to serving as a founder of uSecure, but is looking forward to helping people safely and easily access their private information. He takes technology, security, and privacy very seriously. Gurjas has plenty of experience in C++, Python, and Swift, but is dedicated to betting uSecure through gaining more experience in fields like machine learning and artificial intelligence.
+
+# Strategy
+
+***
+### What Sets Us Apart
+Our AI powered algorithm as opposed to our competitors like duo.
+Our commitment to strong security and privacy. 
+
+### Milestones (OKR) 
+1. Create a robust platform with reliable performance by the first year
+> Improve prediction algorithm to a 90% accuracy rate
+
+2. Transition to final product (alpha) by the second year
+> Reach 500 weekly active subscribed users
+
+3. Scale company by third year
+> Expand to number of servers proportional to current and potential customers
+
+4. Reach out to various companies and schools by fourth year
+> Partner with at least 100 schools/universities/companies across the country
+
+5. Improve satisfaction by fifth year
+> Reach weekly employee satisfaction a rating of 4/5
+
